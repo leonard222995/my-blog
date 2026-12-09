@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>leo's sports</title>
+
+    <!-- Connect the CSS file -->
+    <link rel="stylesheet" a href="style.css">
+</head>
+<body>
+
+    <!-- Website Header -->
+    <header class="header">
+        <div class="logo">leonard<span>sports</span></div>
+
+        <nav>
+            <a href="home.html">home</a>
+            <a href="about us.html">about us</a>
+            <a href="contact.html">contact</a>
+        </nav>
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Home for Sports News</h1>
+            <p>Get the latest news, match updates, and sports stories.</p>
+            <a href="#news" class="btn">Explore News</a>
+        </div>
+    </section>
+
+    <!-- Sports News Section -->
+    <main class="container" id="news">
+        <h2>trending news</h2>
+
+        <!-- Search Bar -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports news..."
+            aria-label="Search sports news"
+        >
+
+        <!-- Category Filters -->
+        <div class="categories">
+            <button class="category active" data-category="All">All</button>
+            <button class="category" data-category="Football">Football</button>
+            <button class="category" data-category="Basketball">Basketball</button>
+            <button class="category" data-category="Tennis">Tennis</button>
+            <button class="category" data-category="Athletics">Athletics</button>
+        </div>
+
+        <!-- Article Cards -->
+        <div class="news-grid" id="newsGrid">
+
+            <article class="news-card" data-category="Football">
+                <img
+                    src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=80"
+                    alt="Football stadium"
+                >
+                <div class="news-content">
+                    <span class="tag">Football</span>
+                    <h3>Football Fans Prepare for an Exciting Season</h3>
+                    <p>Teams are preparing for competitive matches as fans look forward to a new season.</p>
+                    <button class="read-more">Read More</button>
+                    <p class="full-story" hidden>
+                        Football brings supporters together through teamwork,
+                        competition, and memorable performances. Follow your
+                        favourite teams for fixtures, results, and analysis.
+                    </p>
+                </div>
+            </article>
+
+            <article class="news-card" data-category="Basketball">
+                <img
+                    src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80"
+                    alt="Basketball game"
+                >
+                <div class="news-content">
+                    <span class="tag">Basketball</span>
+                    <h3>Basketball: Skills That Make a Difference</h3>
+                    <p>Discover how passing, teamwork, and practice can improve performance on the court.</p>
+                    <button class="read-more">Read More</button>
+                    <p class="full-story" hidden>
+                        Successful basketball teams combine good defence,
+                        accurate shooting, communication, and fitness.
+                        Consistent training helps players develop these skills.
+                    </p>
+                </div>
+            </article>
+
+            <article class="news-card" data-category="Tennis">
+                <img
+                    src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=800&q=80"
+                    alt="Tennis court"
+                >
+                <div class="news-content">
+                    <span class="tag">Tennis</span>
+                    <h3>Tennis Players Focus on Fitness and Technique</h3>
+                    <p>Speed, concentration, and footwork remain important parts of tennis training.</p>
+                    <button class="read-more">Read More</button>
+                    <p class="full-story" hidden>
+                        Tennis players develop their game through regular
+                        practice, physical conditioning, tactical awareness,
+                        and the ability to stay focused under pressure.
+                    </p>
+                </div>
+            </article>
+
+            <article class="news-card" data-category="Athletics">
+                <img
+                    src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=800&q=80"
+                    alt="Athlete running on a track"
+                >
+                <div class="news-content">
+                    <span class="tag">Athletics</span>
+                    <h3>Training Tips for Aspiring Athletes</h3>
+                    <p>Learn why warm-ups, recovery, and consistent training matter for runners.</p>
+                    <button class="read-more">Read More</button>
+                    <p class="full-story" hidden>
+                        Athletes can build endurance gradually with structured
+                        workouts, sufficient rest, balanced nutrition, and
+                        appropriate training plans.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" hidden>No articles found. Try another search.</p>
+    </main>
+
+    
+
+    <!-- Contact Section -->
+    
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> leo's sport. All rights reserved.</p>
+    </footer>
+
+    <!-- Connect the JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
